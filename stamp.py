@@ -1,6 +1,5 @@
 # Adds ?v=<content hash> to local asset URLs in every hand-written page so browsers never mix old and new files.
 # Relative paths resolve against the page; root-absolute paths (/site.css, /favicon.svg) against the repo root.
-# /blog/ is skipped: the newsroom rewrites that block itself. Blog pages get their hashes from newsroom/src/render.mjs.
 import hashlib, re, pathlib
 root = pathlib.Path(__file__).parent
 pattern = re.compile(r'(src|href)="((?!https?:|mailto:|#|data:|//|/blog/)[^"?#]+\.(?:css|js|jpg|jpeg|png|webp|svg))(?:\?v=[0-9a-f]+)?"')
