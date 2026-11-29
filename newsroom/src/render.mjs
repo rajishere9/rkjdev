@@ -142,7 +142,6 @@ function footer(js) {
       <a href="/">Home</a>
       <a href="${B}/">Blog</a>
       <a href="/play/">Play</a>
-      <a href="/candledeep/">CandleDeep game</a>
       <a href="/privacy/">Privacy</a>
       <a href="${B}/feed.xml">RSS</a>
     </nav>
