@@ -23,7 +23,7 @@ jobs:
       - name: Build site
         run: |
           mkdir _site
-          rsync -a --exclude='.git*' --exclude=newsroom --exclude=cf-trigger --exclude=_site --exclude=node_modules --exclude=stamp.py ./ _site/
+          rsync -a --exclude='.git*' --exclude=_site --exclude=node_modules --exclude=stamp.py ./ _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
