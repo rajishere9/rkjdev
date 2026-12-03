@@ -3,7 +3,7 @@
 import hashlib, re, pathlib
 root = pathlib.Path(__file__).parent
 pattern = re.compile(r'(src|href)="((?!https?:|mailto:|#|data:|//|/blog/)[^"?#]+\.(?:css|js|jpg|jpeg|png|webp|svg))(?:\?v=[0-9a-f]+)?"')
-pages = [root / "index.html", root / "404.html", root / "privacy/index.html", *sorted((root / "candledeep").glob("*.html")), root / "candledeep/guide/index.html",
+pages = [root / "index.html", root / "404.html", root / "privacy/index.html", *sorted((root / "candledeep").glob("*.html")), root / "candledeep/guide/index.html", root / "candledeep/press/index.html",
          root / "play/index.html", root / "play/ai-dle/index.html", root / "play/scale-of-ai/index.html", root / "play/night-shift/index.html"]
 for page in pages:
     if not page.is_file():
