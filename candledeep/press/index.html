@@ -34,8 +34,11 @@
 .shots img{width:100%;height:auto;display:block;border-radius:8px}
 .shots figcaption{font-size:14px;margin-top:6px}
 .wide img{width:100%;max-width:640px;height:auto;display:block;border-radius:8px}
+.shots.clips{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));max-width:640px}
+.clips video{width:100%;height:auto;display:block;border-radius:8px;background:#000}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "rkj dev", "item": "https://www.rkjdev.com/"}, {"@type": "ListItem", "position": 2, "name": "CandleDeep", "item": "https://www.rkjdev.com/candledeep/"}, {"@type": "ListItem", "position": 3, "name": "Press kit", "item": "https://www.rkjdev.com/candledeep/press/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoObject", "name": "CandleDeep: can you survive 10 minutes?", "description": "The last minute of a ten-minute CandleDeep run: the candle burns out and the Reaper comes to collect. Vertical 30-second gameplay clip.", "thumbnailUrl": "https://www.rkjdev.com/candledeep/press/candledeep-survive10-poster.jpg", "contentUrl": "https://www.rkjdev.com/candledeep/press/candledeep-survive10-short.mp4", "uploadDate": "2026-12-05", "duration": "PT30S", "width": 720, "height": 1280, "publisher": {"@type": "Organization", "name": "RKJDEV Labs", "url": "https://www.rkjdev.com/"}}, {"@type": "VideoObject", "name": "CandleDeep: Orbiting Axes evolve into Whirlwind", "description": "A CandleDeep weapon evolution: the Orbiting Axes evolve into the Whirlwind. Vertical 30-second gameplay clip.", "thumbnailUrl": "https://www.rkjdev.com/candledeep/press/candledeep-whirlwind-poster.jpg", "contentUrl": "https://www.rkjdev.com/candledeep/press/candledeep-whirlwind-short.mp4", "uploadDate": "2026-12-05", "duration": "PT30S", "width": 720, "height": 1280, "publisher": {"@type": "Organization", "name": "RKJDEV Labs", "url": "https://www.rkjdev.com/"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -54,7 +57,7 @@
 <main id="main" class="wrap page app">
   <p class="muted"><a href="/candledeep/">CandleDeep</a> › Press kit</p>
   <h1>CandleDeep press kit</h1>
-  <p class="meta">Updated 3 December 2026 · Game version 0.5.2 (Google Play)</p>
+  <p class="meta">Updated 5 December 2026 · Game version 0.5.2 (Google Play)</p>
   <p class="lede">CandleDeep is a free pixel-art roguelike survivor for Android that plays fully offline. You move with one thumb, your weapons attack on their own, and each run lasts up to ten minutes. It also has a free version for PC, Mac, Linux and browsers. Everything on this page may be used to write about the game.</p>
   <ul class="facts" aria-label="Get the game">
     <li class="on"><a href="https://play.google.com/store/apps/details?id=com.rkjdev.candledeep&amp;referrer=utm_source%3Drkjdev%26utm_medium%3Dsite%26utm_campaign%3Dpresskit" style="color:inherit">Google Play ↗</a></li>
@@ -101,6 +104,13 @@
     <iframe src="https://www.youtube-nocookie.com/embed/WwbklbExENs" title="CandleDeep gameplay trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:8px"></iframe>
   </div>
   <p><a href="https://www.youtube.com/watch?v=WwbklbExENs">Watch on YouTube</a>. You may embed it.</p>
+
+  <h2 id="clips">Gameplay clips</h2>
+  <p>Two vertical 30-second clips, 720 × 1280 MP4 with sound, recorded in the game (version 0.5.1). Free to use in articles and videos about CandleDeep; you may download them.</p>
+  <div class="shots clips">
+    <figure><video controls playsinline preload="none" width="720" height="1280" poster="candledeep-survive10-poster.jpg"><source src="candledeep-survive10-short.mp4" type="video/mp4"></video><figcaption>Can you survive 10 minutes? The candle burns out and the Reaper arrives. <a href="candledeep-survive10-short.mp4" download>Download MP4 (12 MB)</a></figcaption></figure>
+    <figure><video controls playsinline preload="none" width="720" height="1280" poster="candledeep-whirlwind-poster.jpg"><source src="candledeep-whirlwind-short.mp4" type="video/mp4"></video><figcaption>Orbiting Axes evolve into the Whirlwind. <a href="candledeep-whirlwind-short.mp4" download>Download MP4 (8 MB)</a></figcaption></figure>
+  </div>
 
   <h2 id="screenshots">Screenshots</h2>
   <p>Full size, 1080 × 1920 PNG, captured in the game. Select one to open the full-size file.</p>
